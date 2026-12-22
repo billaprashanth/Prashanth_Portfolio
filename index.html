@@ -1,491 +1,205 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
-    <title>Portfolio-Dashboard</title>
-    <!-- GSAP CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  </head>
-  <body>
-    <div class="navbar">
-      <h2>Prashanth Billa</h2>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#">Portfolio</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contact Us</a></li>
-      </ul>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prashanth Billa, AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Prashanth Billa, an AI engineer in Hyderabad. Visitors search his resume, run saved insurance claims through a multi-agent demo, and read about his work and projects. Bold turmeric yellow and deep petrol blue, with smooth animation.">
+<meta name="description" content="Prashanth Billa is an AI engineer in Hyderabad building RAG assistants and multi-agent systems with Python, LangChain, LangGraph and FastAPI.">
+<meta property="og:title" content="Prashanth Billa, AI Engineer">
+<meta property="og:description" content="RAG assistants and multi-agent systems. Try the live demos.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f5b51f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c3547'/%3E%3Cpath d='M10 25V7h7.500a5.500 5.500 0 0 1 0 11H10' fill='none' stroke='%23f5b51f' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-      <button class="Hire-btn">
-        <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"
-          >Hire Me</a
-        >
-      </button>
-      <!-- <button id="themeToggle">🌙</button> -->
-    </div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Prashanth Billa</a>
+  <nav aria-label="Main">
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <div class="main">
-      <h4>Hi, I Am <span>Prashanth Billa</span></h4>
-      <p class="title">Data Scientist & AI Enginner</p>
-      <p class="subtitle">
-        I'm Design And Code Beautiful Simple Things on Data Science & AI/ML.
-      </p>
-      <img src="./assets/Prashanth-Logo-2.png" />
-    </div>
+<main id="main">
 
-    <div class="guarantee">
-      <div class="item">
-        <div class="icon">
-          <i class="bx bx-check-shield"></i>
-        </div>
-        <div class="info">
-          <h3>Fresher</h3>
-          <p>Work Experience</p>
-        </div>
-        <i class="bx bx-chevron-right"></i>
-      </div>
-
-      <div class="item">
-        <div class="icon">
-          <i class="bx bx-check-circle"></i>
-        </div>
-        <div class="info">
-          <h3>+10</h3>
-          <p>Completes Projects</p>
-        </div>
-        <i class="bx bx-chevron-right"></i>
-      </div>
-
-      <div class="item">
-        <div class="icon">
-          <i class="bx bx-laugh"></i>
-        </div>
-        <div class="info">
-          <h3>Work</h3>
-          <p>FreeLance</p>
-        </div>
-        <i class="bx bx-chevron-right"></i>
+<section class="hero" id="top">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <h1><span>Prashanth</span> <span>Billa</span></h1>
+    <div class="intro">
+      <p>I’m an AI engineer in Hyderabad. I build assistants that look things up before they answer, and agent systems that show how they reached a decision.</p>
+      <div class="acts">
+        <a class="btn" href="Prashanth_Billa_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="btn line" href="#projects">See projects</a>
       </div>
     </div>
+  </div>
+  <img class="me" src="img/prashanth.webp" width="1000" height="1020" alt="Prashanth Billa in a black blazer and white shirt, smiling" fetchpriority="high">
+</section>
 
-    <h5 class="separator">Who I Am</h5>
-    <div class="about" id="about">
-      <!-- <img src="assets/profile.jpg" /> -->
-      <div class="info">
-        <h3>About Me</h3>
-        <p>
-          Hello! I'm <strong class="p-strong">Billa Prashanth</strong>, a
-          passionate
-          <strong class="p-strong"
-            >Data Science & Artificial Intelligence Engineer</strong
-          >
-          with hands-on experience in building data-driven and AI-powered
-          applications. I focus on transforming raw data into meaningful
-          insights and intelligent systems.
-        </p>
-        <p>
-          <strong class="p-strong">Data Science:</strong>
-          Strong foundation in data cleaning, exploratory data analysis (EDA),
-          feature engineering, and model evaluation. Experienced in working with
-          structured datasets to solve real-world problems using machine
-          learning techniques.
-        </p>
-        <p>
-          <strong class="p-strong">Machine Learning & Deep Learning:</strong>
-          Hands-on experience with regression, classification, and clustering
-          algorithms. Skilled in building and training neural networks using
-          <strong class="p-strong">TensorFlow</strong> and applying evaluation
-          metrics such as accuracy, precision, recall, F1-score, and ROC-AUC.
-        </p>
+<section class="ask" id="ask">
+  <div class="wrap">
+    <div class="ask-l">
+      <h2>Ask my resume</h2>
+      <p>Type a question and it finds the closest passages, the same idea behind the RAG assistants I build.</p>
+      <form id="askf">
+        <label for="q">Your question</label>
+        <div class="field"><input id="q" name="q" autocomplete="off" value="Has he built a RAG system?"><button class="btn" type="submit">Search</button></div>
+      </form>
+      <div class="sugg" id="sugg" aria-label="Example questions"></div>
+      <ol class="hits" id="hits" aria-live="polite"></ol>
+      <p class="fine">This is keyword search running in your browser. It finds passages and doesn’t write answers.</p>
+    </div>
+    <div class="map"><canvas id="map" role="img" aria-label="Map of resume passages, with lines from the question to its closest matches"></canvas></div>
+  </div>
+</section>
 
-        <p>
-          <strong class="p-strong">Generative AI:</strong>
-          Practical experience working with
-          <strong class="p-strong"
-            >LLMs, TF-IDF, Ada embeddings, and LangChain</strong
-          >
-          to build intelligent systems such as AI authorship detection and
-          agent-based reasoning workflows.
-        </p>
-        <p>
-          <strong class="p-strong">Model Deployment & Tools:</strong>
-          Experience in deploying machine learning models using
-          <strong class="p-strong">Flask and Streamlit</strong> for real-time
-          inference. Proficient with tools like
-          <strong class="p-strong"
-            >Python, Pandas, NumPy, SQL, Scikit-learn, TensorFlow, Matplotlib,
-            GitHub, VS Code, and Postman</strong
-          >.
-        </p>
+<section class="skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Generative AI</dt><dd>LLMs, RAG, AI agents, prompt engineering, embeddings, vector databases, guardrails, LLM evaluation</dd></div>
+      <div><dt>Frameworks and models</dt><dd>LangChain, LangGraph, Google Gemini</dd></div>
+      <div><dt>Machine learning and NLP</dt><dd>scikit-learn, XGBoost, TensorFlow, TF-IDF, Word2Vec, NER, feature engineering</dd></div>
+      <div><dt>Programming and data</dt><dd>Python, SQL, Pandas, NumPy, Oracle, SQLite</dd></div>
+      <div><dt>Backend and frontend</dt><dd>FastAPI, Flask, REST APIs, React, TypeScript, Streamlit</dd></div>
+      <div><dt>Cloud and DevOps</dt><dd>Azure DevOps, Docker, Git, GitHub Actions, ServiceNow</dd></div>
+      <div><dt>AI tools</dt><dd>Claude, GitHub Copilot, Microsoft Copilot</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+    <article class="job">
+      <header>
+        <h3>Wipro</h3>
+        <p>Project Engineer, working as a developer</p>
+        <p>March 2026 to present, Hyderabad</p>
+      </header>
+      <div>
+        <p class="lead">I work on two generative AI assistants connected to ServiceNow. One helps support engineers close tickets. The other helps users fix a problem before they raise one.</p>
+        <div class="flow" id="flow">
+          <div class="step" data-s="0"><h4>Ticket</h4><p class="typed" id="typed">VPN drops after password change</p></div>
+          <div class="step" data-s="1"><h4>Guardrails</h4><p>Is this a request the agent should handle?</p></div>
+          <div class="step" data-s="2"><h4>Retrieval</h4><ul class="docs"><li>VPN setup guide</li><li>Password policy</li><li>Similar past incident</li></ul></div>
+          <div class="step" data-s="3"><h4>Resolution steps</h4><ol><li>Clear saved credentials</li><li>Sign in with the new password</li><li>Reconnect and test</li></ol></div>
+        </div>
+        <div class="flow-foot"><p class="fine">A simplified picture with a made-up ticket.</p><button class="txt" id="replay" type="button">Play again</button></div>
+        <ul class="pts">
+          <li>Built the agent that turns a ticket’s short description into step-by-step guidance.</li>
+          <li>Developed the RAG pipeline with LangChain and a vector database, over documents and past incidents.</li>
+          <li>Built the assistant users can try before raising a request.</li>
+          <li>Implemented gatekeeper and guardrail layers for requests and LLM responses.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <header>
+        <h3>ExcelR Solutions</h3>
+        <p>Data Science Intern</p>
+        <p>June to September 2025, Hyderabad</p>
+      </header>
+      <div>
+        <p class="lead">I built and evaluated classification and regression models, from data exploration and feature engineering to tuning and cross-validation.</p>
+        <ul class="pts"><li>Implemented NLP pipelines with text cleaning, TF-IDF and named entity recognition.</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="claim" id="projects">
+  <div class="wrap">
+    <div class="ptop">
+      <h2>ClaimGuard AI</h2>
+      <p>Sixteen LangGraph agents read a medical insurance claim, check it from five sides at once, and route it to approval, human review or fraud investigation. Pick a claim and watch them work.</p>
+    </div>
+    <div class="desk">
+      <div class="files" id="files" role="group" aria-label="Sample claims"></div>
+      <div class="agents" id="agents" aria-hidden="true"></div>
+      <div class="verdict" id="verdict" aria-live="polite">
+        <p class="vl">Fraud score out of 100</p>
+        <p class="score" id="score">0</p>
+        <div class="bar"><i id="bar"></i></div>
+        <p class="dec" id="dec">Reading the claim</p>
+        <ul id="why"></ul>
       </div>
     </div>
-
-    <h5 class="separator">My Skills</h5>
-
-    <div class="skills" id="skills">
-      <!-- LEFT : TOOLS -->
-      <div class="left">
-        <div class="info">
-          <h3>TOOLS</h3>
-          <p>
-            Hands-on experience with modern ML development tools, experiment
-            tracking, version control, and deployment utilities.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill">JUPYTER NOTEBOOK</div>
-          <div class="skill">ANACONDA</div>
-          <div class="skill">GIT</div>
-          <div class="skill">GITHUB</div>
-          <div class="skill">FASTAPI</div>
-          <div class="skill">REST APIS</div>
-          <div class="skill">DOCKER (BASICS)</div>
-          <div class="skill">AWS (BASICS)</div>
-          <div class="skill">MYSQL</div>
-          <div class="skill">VECTOR DATABASES</div>
-        </div>
-      </div>
-
-      <!-- RIGHT : TECHNOLOGIES -->
-      <div class="right">
-        <div class="info">
-          <h3>TECHNOLOGIES</h3>
-          <p>
-            Strong foundation in machine learning, NLP, and GenAI technologies
-            for building scalable AI systems.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          <!-- Programming -->
-          <div class="skill">PYTHON</div>
-          <div class="skill">R</div>
-
-          <!-- ML / AI -->
-          <div class="skill">MACHINE LEARNING</div>
-          <div class="skill">DEEP LEARNING</div>
-          <div class="skill">ARTIFICIAL INTELLIGENCE</div>
-          <div class="skill">MODEL EVALUATION</div>
-
-          <!-- NLP / GENAI -->
-          <div class="skill">NATURAL LANGUAGE PROCESSING (NLP)</div>
-          <div class="skill">TEXT EMBEDDINGS</div>
-          <div class="skill">SEMANTIC SEARCH</div>
-          <div class="skill">RETRIEVAL-AUGMENTED GENERATION (RAG)</div>
-          <div class="skill">LARGE LANGUAGE MODELS (LLMs)</div>
-
-          <!-- LIBRARIES -->
-          <div class="skill">NUMPY</div>
-          <div class="skill">PANDAS</div>
-          <div class="skill">SCIKIT-LEARN</div>
-          <div class="skill">TENSORFLOW</div>
-          <div class="skill">PYTORCH</div>
-        </div>
+    <p class="fine">Saved results from the real app, run on its synthetic sample claims.</p>
+    <div class="facts">
+      <dl><div><dt>ROC-AUC</dt><dd>0.92</dd></div><div><dt>Precision</dt><dd>0.89</dd></div><div><dt>Recall</dt><dd>0.78</dd></div></dl>
+      <div>
+        <p>These scores are from the gradient boosting model on held-out data, after training on 8,000 synthetic claims. It works beside 40+ rules that give a reason for every flag.</p>
+        <p class="tech">Python, LangGraph, FastAPI, scikit-learn, SQLite, Docker, GitHub Actions</p>
+        <div class="acts"><a class="btn" href="https://claimguard-ai-lyun.onrender.com" target="_blank" rel="noopener">Open live app</a><a class="btn line" href="https://github.com/billaprashanth/ClaimGuard-AI" target="_blank" rel="noopener">View code</a></div>
+        <p class="fine">The live app sleeps when idle, so the first load can take about a minute.</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <!-- Video Tag -->
-    <div class="video-container">
-      <h1>My First FreeLance Projects</h1>
-      <video controls>
-        <source src="assets\Free-lance-1.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-      <!-- <h2 class="">NLP ChatBot</h2> -->
-      <video controls>
-        <source src="assets\chatbot.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+<section class="coach">
+  <div class="wrap">
+    <div class="ptop">
+      <h2>AI Interview Coach</h2>
+      <p>Three AI interviewers read your resume and the job description, question your claims, and give a hire or no-hire report.</p>
     </div>
+    <div class="shots" id="shots">
+      <img src="img/interview-report.webp" width="1420" height="880" loading="lazy" alt="Interview report showing a no-hire verdict, a score of 32 out of 100 and the panel's debrief">
+      <img src="img/interview-coach.webp" width="1420" height="1000" loading="lazy" alt="Interview in progress, with HR, tech lead and hiring manager taking turns to ask questions">
+    </div>
+    <div class="cols">
+      <div><h3>Questions that adapt</h3><p>Vague answers get a follow-up. Difficulty changes with how well you do.</p></div>
+      <div><h3>Scores you can check</h3><p>A dashboard compares AI scores with blind human ratings, using weighted kappa, correlation, MAE and bias.</p></div>
+      <div><h3>Any model behind it</h3><p>Runs on Gemini, any OpenAI-compatible API, or an offline mock for tests.</p></div>
+    </div>
+    <div class="cfoot"><p class="tech">Python, LangGraph, Google Gemini, FastAPI, SQLAlchemy, React, TypeScript, Docker</p><a class="btn" href="https://github.com/billaprashanth/ai-interview-coach" target="_blank" rel="noopener">View code</a></div>
+    <p class="fine">Screenshots from the app’s offline demo mode with a sample candidate.</p>
+  </div>
+</section>
 
-    <!-- Project Section -->
+<section class="more">
+  <div class="wrap">
+    <h2>Earlier projects</h2>
+    <a class="row" href="https://github.com/billaprashanth/GenAI-Code-Authorship-Project" target="_blank" rel="noopener"><h3>Code authorship detection</h3><p>Tells AI-generated code from human-written code with 87% accuracy, using TF-IDF, Word2Vec and Ada embeddings.</p><span>View code</span></a>
+    <a class="row" href="https://github.com/billaprashanth/ai-personal-health-assistant" target="_blank" rel="noopener"><h3>Personal health assistant</h3><p>A FastAPI and React app with an ML symptom checker covering 41 diseases and an FAQ bot.</p><span>View code</span></a>
+    <a class="row" href="https://github.com/billaprashanth/image-super-resolution-GAN" target="_blank" rel="noopener"><h3>Image super-resolution</h3><p>A GAN trained in TensorFlow on 685 image pairs, served through a Flask web app.</p><span>View code</span></a>
+  </div>
+</section>
 
-    <!-- Data Science Projects Section -->
-    <section class="project-section">
-      <h2 class="projects" style="margin-bottom: 25px">
-        Data Science Projects
-      </h2>
-      <div class="project-grid">
-        <div class="project-item">
-          <img src="./assets/GenAI_code_AI.png" alt="ML Authorship" />
-          <div class="headings">
-            <h2>AI Code Authorship Detection</h2>
-            <p>Tech stack: Python, Scikit-learn</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/gen_ds.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-        <div class="project-item">
-          <img src="./assets/reolution_img_ds.png" alt="ML Authorship" />
-          <div class="headings">
-            <h2>Image Super Resolution Using GAN</h2>
-            <p>Tech stack: Python, Deep Learning</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/imgResol_ds.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-        <div class="project-item">
-          <img src="./assets/Stock_mainimg.png" alt="ML Authorship" />
-          <div class="headings">
-            <h2>Stock Price Prediction</h2>
-            <p>Tech stack: Python, Scikit-learn</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/stockPrice.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Data Science Projects Ends-->
+<section class="learn" id="education">
+  <div class="wrap">
+    <div class="edu">
+      <div><h3>Education</h3><p><b>B.Tech in Artificial Intelligence</b><br>Anurag University, Hyderabad, 2025<br>CGPA 8.64 out of 10</p></div>
+      <div><h3>Certifications</h3><p><b>OCI 2025 Data Science Professional</b><br>Oracle, April 2026</p><p><b>OCI 2025 AI Foundations Associate</b><br>Oracle, April 2026</p></div>
+    </div>
+  </div>
+</section>
 
-    <!-- SQL Projects Section -->
-    <section class="project-section">
-      <h2 class="projects" style="margin-bottom: 25px">SQL Projects</h2>
-      <div class="project-grid">
-        <div class="project-item">
-          <img src="./assets/Retail_Sale.jpg" alt="ML Authorship" />
-          <div class="headings">
-            <h2>Retail Sales SQL Project</h2>
-            <p>Tech stack: SQL</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/Retail_SQL.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-        <div class="project-item">
-          <img src="./assets/library-img.jpg" alt="ML Authorship" />
-          <div class="headings">
-            <h2>Library Management System</h2>
-            <p>Tech stack: SQL</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/Library-SQL.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- SQL Project Section Ends -->
-
-    <section class="project-section">
-      <h1 class="projects" style="margin-bottom: 25px">
-        Web Development Projects
-      </h1>
-      <div class="project-grid">
-        <!-- Project - 1 -->
-        <div class="project-item">
-          <img src="assets/Event-app.png" alt="Event App" />
-          <div class="headings">
-            <h2>The Event Hub Website</h2>
-            <p>Tech stack: ReactJs</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/event_web.html" target="_blank"
-              >Click Here <i class="bx bx-chevron-right"></i
-            ></a>
-          </div>
-        </div>
-        <!-- project - 2 -->
-        <div class="project-item">
-          <img src="assets/Scikit-Project1.png" />
-          <div class="headings">
-            <h2>Scikit-Bootstrap</h2>
-            <p>Tech stack : Bootstrap 5.3 & scss</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/bootstrap_web.html" target="_blank">
-              Click Here
-              <i class="bx bx-chevron-right"></i>
-            </a>
-          </div>
-        </div>
-        <!-- Project - 3 -->
-        <div class="project-item">
-          <img src="assets/SocialMedia.png" />
-          <div class="headings">
-            <h2>Social Media</h2>
-            <p>Tech stack : ReactJs</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/socialMedia_web.html" target="_blank">
-              Click Here
-              <i class="bx bx-chevron-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Project - 4 -->
-        <div class="project-item">
-          <img src="assets/Food-delivery-dashboard.png" />
-          <div class="headings">
-            <h2>Food Dashboard</h2>
-            <p>Tech stack : HTML, CSS & JavaScript</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/Food_Web.html" target="_blank">
-              Click Here
-              <i class="bx bx-chevron-right"></i>
-            </a>
-          </div>
-        </div>
-        <!-- Project - 5 -->
-        <div class="project-item">
-          <img src="assets/Movie-info-Project1.png" class="second-img" />
-          <div class="headings">
-            <h2>Movie Application</h2>
-            <p>Tech stack : HTML, CSS, JavaScript</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/movie_web.html" target="_blank">
-              Click Here
-              <i class="bx bx-chevron-right"></i>
-            </a>
-          </div>
-        </div>
-        <!-- Project - 6 -->
-        <div class="project-item">
-          <img src="assets/portfoliooo.png" class="second-img" />
-          <div class="headings">
-            <h2>Personal Portfolio</h2>
-            <p>Tech stack : ReactJs</p>
-          </div>
-          <div class="link">
-            <a href="./Sections/portfolio_web.html" target="_blank">
-              Click Here
-              <i class="bx bx-chevron-right"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer Section -->
-    <footer>
-      <div class="left" id="contact">
-        <h1>Get in Touch</h1>
-        <p>
-          Stay Connected: Follow Us on LinkedIn & GitHub, and More for Updates
-          and Insights!
-        </p>
-      </div>
-      <div class="right">
-        <a
-          href="https://www.linkedin.com/in/prashanth-billa-566020348/"
-          target="_blank"
-          class="icons"
-          ><i class="bx bxl-linkedin"></i
-        ></a>
-        <a
-          href="https://github.com/billaprashanth"
-          target="_blank"
-          class="icons"
-          ><i class="bx bxl-github"></i
-        ></a>
-      </div>
-    </footer>
-
-    <script>
-      gsap.registerPlugin(ScrollTrigger);
-      // Animate the navbar
-      gsap.from(".navbar", {
-        duration: 1,
-        y: -100,
-        opacity: 0,
-        ease: "bounce.out",
-      });
-
-      // Animate the main intro
-      gsap.from(".main h4, .main .title, .main .subtitle, .main img", {
-        opacity: 0,
-        y: 50,
-        duration: 1,
-        stagger: 0.3,
-        scrollTrigger: {
-          trigger: ".main",
-          start: "top 80%",
-        },
-      });
-
-      // Animate about section
-      gsap.from(".about .info p", {
-        opacity: 0,
-        x: -100,
-        duration: 1,
-        stagger: 0.3,
-        scrollTrigger: {
-          trigger: ".about",
-          start: "top 85%",
-        },
-      });
-
-      // Animate skills icons
-      gsap.from(".skills .right .item", {
-        scale: 0,
-        opacity: 0,
-        duration: 0.5,
-        stagger: 0.1,
-        scrollTrigger: {
-          trigger: ".skills",
-          start: "top 85%",
-        },
-      });
-
-      // Animate each project-item
-      gsap.utils.toArray(".project-item").forEach((item, index) => {
-        gsap.from(item, {
-          opacity: 0,
-          y: 100,
-          duration: 0.7,
-          delay: index * 0.1,
-          scrollTrigger: {
-            trigger: item,
-            start: "top 90%",
-          },
-        });
-      });
-
-      // Footer animation
-      gsap.from("footer .left, footer .right", {
-        opacity: 0,
-        y: 50,
-        duration: 1,
-        stagger: 0.3,
-        scrollTrigger: {
-          trigger: "footer",
-          start: "top 90%",
-        },
-      });
-    </script>
-    <script>
-      const toggle = document.getElementById("themeToggle");
-      toggle.onclick = () => {
-        document.body.classList.toggle("dark");
-        localStorage.setItem("theme", document.body.classList.contains("dark"));
-      };
-
-      if (localStorage.getItem("theme") === "true") {
-        document.body.classList.add("dark");
-      }
-    </script>
-  </body>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s talk about AI engineering</h2>
+    <p class="mail"><a href="mailto:prashanthbilla003@gmail.com">prashanthbilla003@gmail.com</a></p>
+    <div class="acts">
+      <button class="btn" id="copy" type="button">Copy email</button>
+      <a class="btn line" href="https://www.linkedin.com/in/prashanth-billa-566020348" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn line" href="https://github.com/billaprashanth" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn line" href="Prashanth_Billa_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Prashanth Billa, Hyderabad, India</p><a href="#top">Back to top</a></div></footer>
+<a class="totop" id="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
+<script src="claims.js"></script>
+<script src="main.js"></script>
+</body>
 </html>
